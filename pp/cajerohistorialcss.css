@@ -1,0 +1,17 @@
+﻿td, table, tr {
+    background:rgba(183, 170, 170, 0.85);
+    margin-left: 20px;  
+    border: none;
+    border-bottom: 1px solid;
+    width: 90%;
+    font-size: 20px;
+    font-style: normal;
+}
+table {
+    border: solid;
+}
+a{
+    background:none;
+}
+a:link{color:black;}
+a:visited{color:black;}

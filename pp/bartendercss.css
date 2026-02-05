@@ -1,0 +1,66 @@
+﻿body {
+    font-family: Constantia, Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: url(fondobartender.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.contenedor {
+    background: #99FF99;
+    margin-top: 150px;
+    padding: 3px;
+}
+
+h1 {
+    text-align: center;
+    color: black;
+    font-size: 40px;
+    padding-top: 30px;
+    text-decoration-line: underline;
+}
+
+.itempedido {
+    text-align: left;
+}
+
+.itemcomentario {
+    text-align: center;
+}
+
+.itemfinalizado {
+    text-align: right;
+}
+
+.itemlista {
+    padding-top: 20px;
+}
+
+th {
+    border-bottom-style: solid;
+}
+
+.tabla {
+    width: 100%;
+    text-align: center;
+    margin: 0px;
+}
+
+td {
+    height: 30px;
+    border-bottom-style: solid;
+    border-right-style: solid;
+}
+
+.anterior {
+    text-align: right;
+    padding: 10px;
+}
+a:link {
+    color: #210641;
+}
+a:visited{color:#210641;}
+a{
+    text-decoration-line:none;
+    font-size:20px;
+}

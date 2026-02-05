@@ -1,0 +1,40 @@
+﻿body {
+    font-family: Constantia,Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: url(cajero.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    padding-bottom: 60px;
+}
+
+.formulario {
+    background: rgba(215, 168, 168, 0.88);
+    margin-top: 60px;
+}
+
+h1 {
+    text-align: center;
+    color: black;
+    font-size: 40px;
+    padding-top: 30px;
+    text-decoration-line:underline;
+
+}
+.historial{
+    text-align: right;
+    padding-right: 15px;
+
+}
+a{
+    text-decoration: none;
+    background: black;
+}
+td {
+    font-style: italic;
+    font-size: x-large;
+    border-style: double;
+    background: black;
+    border-color: white;
+}
+a:link {color:#f8a7a7;}
+a:visited {color: #f8a7a7;}
